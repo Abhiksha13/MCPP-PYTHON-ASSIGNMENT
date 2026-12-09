@@ -1,6 +1,6 @@
 import mymath
 while True:
-    print("/n-----MYMATH MODULE------")
+    print("/n------MYMATH MODULE------")
     print("1. Factorial")
     print("2. Prime Number")
     print("3. Reverse Number")
