@@ -1,4 +1,4 @@
-# mymath.py
+
 
 def factorial(n):
     fact = 1
