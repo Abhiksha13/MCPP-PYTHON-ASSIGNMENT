@@ -3,8 +3,7 @@ for i in range(1, 11):
 
     for j in range(1, 11):
         print(i, "x", j, "=", i * j)
-
-
+
 start = int(input("Enter starting range: "))
 end = int(input("Enter ending range: "))
 print("Prime numbers between", start, "and", end, "are:")
